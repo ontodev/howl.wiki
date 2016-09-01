@@ -71,3 +71,5 @@ through a number of small steps.
 
     - `<predicate>:>> expression` which assumes Manchester Syntax
     - `<predicate> TYPE <type>:>> expression` where the syntax type is explicit
+
+15. Introduce syntax for OWL annotations. Using `> <predicate>: object` will annotate the previous statement with this predicate and object. Nesting `>>` allows nested OWL annotations.
